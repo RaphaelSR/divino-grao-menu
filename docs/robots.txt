@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://raphaelsr.github.io/divino-grao-menu/sitemap.xml
